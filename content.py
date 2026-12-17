@@ -275,7 +275,7 @@ BANNER = (
     '<div class="btitle"><span class="pl">Building QAD | Redzone\'s</span> global <span class="co">GTM hiring engine</span></div>'
     '<div class="bsub">A delivery plan for the role: how I would partner with QAD | Redzone\'s new commercial leaders, hire 50–60 go-to-market people a year across the Americas and EMEA, and build a consistent, repeatable hiring process without slowing the hires that are needed now</div>'
     '<div class="by"><b>Adam Baig</b> · Global GTM Talent Acquisition · London · '
-    '<a href="https://www.linkedin.com/in/adambaiguk">LinkedIn</a> · <a href="https://github.com/SkynetAI-Labs">GitHub</a></div>'
+    '<a href="https://www.linkedin.com/in/adambaiguk">LinkedIn</a> · <a href="https://github.com/SkynetAI-Labs">GitHub</a> · <a href="https://peachbox-demo.streamlit.app">PeachBox. demo</a></div>'
     '</div><div class="stripe"></div>')
 
 KPIS = '<div class="kpis">' + "".join(
@@ -299,20 +299,21 @@ S.append(("Executive summary", p("QAD | Redzone has rebuilt much of its commerci
  ])))
 
 S.append(("The brief and how this plan responds", table(["What the role asks for", "How this plan delivers it", "Section"], [
-    ["Lead global GTM recruitment, focused on SaaS sales and leadership", "A full talent acquisition operating model, role scorecards and a tech-focused target map", "06, 07, 11, 12"],
-    ["Build trusted relationships with senior stakeholders and challenge briefs", "Workforce planning, a detailed intake, a meeting cadence with each US and EMEA leader, and scripts for pushing back", "08, 09, 10"],
-    ["Consistent hiring processes that improve quality and candidate experience", "Screening guides, interview design, scoring rubrics, debriefs, references and candidate care standards", "15 to 20"],
-    ["Direct sourcing plus specialist search partners; 50–60 hires a year", "A sourcing playbook with search strings, a search partner model and a capacity plan", "13, 21, 22"],
-    ["Shape a stronger internal recruitment engine without slowing hiring", "ATS and reporting, onboarding and quality of hire, a 90-day plan and a 12-month roadmap", "23 to 26"],
-    ["Credibility with US stakeholders; experience across the Americas", "Regional plan, US working hours, a worked example of a Chicago hire and interview preparation", "14, 27, 31"],
+    ["Lead global GTM recruitment, focused on SaaS sales and leadership", "One talent acquisition operating model, role scorecards and a tech-focused target map", "§§[My talent acquisition operating model|What great looks like: role scorecards|Where the talent is: competitor and target map]"],
+    ["50–60 hires a year across regions", "A volume hiring engine: hire mix, funnel maths, group hiring and assessment days, plus a capacity plan", "§§[Volume hiring engine: 50–60 GTM hires a year|Capacity plan: delivering 50–60 hires a year]"],
+    ["Build trusted relationships with senior stakeholders and challenge briefs", "Workforce planning, a detailed intake, a meeting rhythm with each US and EMEA leader, push-back scripts and a day-to-day playbook", "§§[Workforce planning with leaders and finance|The intake meeting: setting up every search to succeed|Partnering with senior, US-based stakeholders|Stakeholder management in practice: the day-to-day]"],
+    ["Direct sourcing plus specialist search partners", "A sourcing playbook with search strings, PeachBox. in the workflow, and a managed agency model with release rules and scorecards", "§§[Sourcing playbook: direct first|PeachBox. in my sourcing workflow|Third-party agencies and specialist search partners]"],
+    ["Consistent hiring processes that improve quality and candidate experience", "Screening guides, interview design, scoring, debriefs, references, offers and candidate care standards", "§§[Recruiter screen: 30 minutes that save hours|Interview design: consistent, fair and fast|Debrief and decision|Candidate experience standards]"],
+    ["Shape a stronger internal recruitment engine without slowing hiring", "ATS and reporting, onboarding and quality of hire, a 90-day plan and a 12-month roadmap", "§§[ATS, data and reporting|First 90 days|Building the internal recruitment engine]"],
+    ["Credibility with US stakeholders; experience across the Americas", "Regional plan, US working hours, a worked Chicago hire and interview preparation", "§§[Regional delivery plan|Worked example: hiring an ERP Account Executive in Chicago|Interview preparation: questions I expect and my answers]"],
  ])))
 
 S.append(("What you'll bring: my evidence", table(["They ask for", "My evidence", "How I would show it in interview"], [
-    ["A track record of leading global GTM hiring in a scaling SaaS technology business; AI exposure valuable", "120+ GTM hires across the UK, Europe and the US for technology and software companies, often embedded in client teams as their dedicated recruiter; my own AI sourcing assistant and Google AI certificate", "Two stories: building a full sales team from scratch, and an embedded campaign where I owned every hire"],
-    ["Strong knowledge of commercial hiring and the SaaS sales motion", "Hired every seat in the motion: BDRs and SDRs, AEs, Solutions Engineers, Customer Success, RevOps and sales leaders up to CRO", "Walk through what separates a great AE from an average one, with the evidence I look for (section 06)"],
+    ["A track record of leading global GTM hiring in a scaling SaaS technology business; AI exposure valuable", "120+ GTM hires across the UK, Europe and the US for technology companies, from industrial technology to software, including two fast-growing scale-ups, one PE-backed; often embedded in client teams as their dedicated recruiter; my own AI sourcing assistant and Google AI certificate", "Two stories: building a full sales team from scratch, and an embedded campaign where I owned every hire"],
+    ["Strong knowledge of commercial hiring and the SaaS sales motion", "Hired every seat in the motion: BDRs and SDRs, AEs, Solutions Engineers, Customer Success, RevOps and sales leaders up to CRO", "Walk through what separates a great AE from an average one, with the evidence I look for (section §[The SaaS sales motion and what it means for hiring])"],
     ["Credibility with senior, US-based stakeholders and the confidence to push back", "Trusted partner to VPs of Sales and Managing Directors at almost every client, including US hiring", "A real example of challenging a brief with market data and the result"],
     ["Balance hands-on delivery with improving hiring processes", "Ran 10–15 live searches while growing two recruitment teams from 1 to 11 and 3 to about 23, hiring and training every consultant", "Show the process in this plan and how it runs alongside live delivery"],
-    ["Experience across regions, including the Americas", "Hired across the US, UK and Europe; around 170 people mobilised onto international projects in one campaign", "Explain how I cover US time zones from London (section 14)"],
+    ["Experience across regions, including the Americas", "Hired across the US, UK and Europe; around 170 people mobilised onto international projects in one campaign", "Explain how I cover US time zones from London (section §[Regional delivery plan])"],
  ])))
 
 S.append(("Who QAD | Redzone is", p("QAD was founded in 1979 by Pamela Lopker to build ERP software for manufacturers, and today serves customers in more than 100 countries. Thoma Bravo took the company private in 2021 in a deal worth about $2 billion. In February 2023 QAD bought Redzone, the Miami-based connected workforce platform, for about $1 billion, its largest acquisition to date.")
@@ -416,7 +417,7 @@ S.append(("Partnering with senior, US-based stakeholders", p("This role lives or
     ["Finance", "Headcount and pay within budget", "Approved requisitions only; offers outside range sent with a clear business case"],
     ["HR business partners and legal", "Compliant offers and contracts in each country", "Early sight of offers, notice terms and restrictive covenants"],
     ["Marketing", "A consistent employer brand", "Job ads, careers content and stories from top sellers"],
-    ["Third-party search partners", "Clear briefs, fast feedback and fair terms", "Managed through the preferred supplier model in section 21"],
+    ["Third-party search partners", "Clear briefs, fast feedback and fair terms", "Managed through the preferred supplier model in section §[Third-party agencies and specialist search partners]"],
  ])
  + table(["Meeting", "Who", "When", "Purpose"], [
     ["Weekly 1:1", "Each GM or regional sales leader", "30 minutes; US leaders at 2–4pm UK time", "Pipeline by role, decisions needed, risks"],
@@ -576,6 +577,23 @@ S.append(("Third-party agencies and specialist search partners", p("Direct sourc
     ["Quarterly reviews", "Shortlist time, interview-to-offer, offer acceptance, 12-month retention and cost per hire, by agency"],
     ["Cost control", "Agency spend reported monthly; spend falls as talent pools, referrals and direct sourcing grow"],
  ])
+ + flow(["Select partners", "Agree terms", "Brief", "Calibrate with HM", "Submit via TA", "Feedback in 48h", "Quarterly review"])
+ + table(["Release rule: a role goes to a partner when…", "Why"], [
+    ["No qualified shortlist after 15 working days of direct sourcing", "The market is thinner than the map suggested, so speed matters more than fee"],
+    ["The role is VP, regional GM or confidential", "Retained search from day one protects the incumbent and the brand"],
+    ["We open in a new country with no network yet", "A local specialist knows the market, language and pay"],
+    ["Live roles go above my capacity (around 15)", "A partner covers the peak, under my process, so quality holds"],
+ ])
+ + table(["Agency scorecard", "Target (for discussion)"], [
+    ["Shortlist delivered", "Within 10 working days of the brief"],
+    ["CV to interview rate", "50% or more"],
+    ["Interview to offer rate", "25% or more"],
+    ["Offer acceptance", "85% or more"],
+    ["12-month retention of agency hires", "90% or more"],
+    ["Duplicate or unsolicited submissions", "None"],
+    ["Fee", "Within the agreed rate, no exceptions without approval"],
+ ])
+ + note("Why I can run this well: 15 years agency-side, so I know what makes an agency deliver, and I worked alongside many agencies on major multi-agency projects, splitting roles by specialism and coordinating shortlists so hiring managers never saw duplicates.")
  + cards([
     ("Fair to agencies", "Clear briefs and fast feedback get the best partners working on our roles first."),
     ("Fair to candidates", "Duplicate checks and clear ownership rules mean no candidate is submitted twice or caught in a fee dispute."),
@@ -672,6 +690,9 @@ S.append(("Interview preparation: questions I expect and my answers", table(["Qu
     ["How do you keep quality high at volume?", "Scorecards agreed at intake, structured interviews with exercises, scores before debriefs and a 90-day quality review."],
     ["How would you reduce agency spend?", "Direct sourcing as the default, talent pools for repeat roles, referrals, and a preferred partner list with agreed fees used only where it adds speed."],
     ["How do you use AI in recruiting?", "I built my own AI sourcing assistant. AI helps me map markets and draft outreach; I check every shortlist and people make every decision."],
+    ["How would you hire a group of SDRs or AEs at once?", "One scorecard, a two-week sourcing sprint, batch screens, an assessment day with role-plays, offers in the same week and one start date with shared onboarding."],
+    ["A hiring manager keeps changing the brief. What do you do?", "Pause sourcing, re-run a 20-minute intake, write the new brief down, get it signed off, and show what the change does to time and pay."],
+    ["How do you decide when to use an agency?", "Clear release rules: senior or confidential roles, new countries, peaks above capacity, or no shortlist after 15 working days direct. Everything else stays in-house."],
     ["What would you do in your first 30 days?", "Meet every GM, agree priorities, deliver shortlists for the most urgent roles, review current agencies and spend, and start the process work."],
  ])))
 
@@ -680,11 +701,134 @@ S.append(("Summary of fit", cards([
     ("Stakeholder partnership", "Trusted hiring partner to VPs of Sales and Managing Directors, confident to challenge briefs with market data."),
     ("Direct sourcing", "Every hire came from pipelines I built myself through headhunting, mapping and referrals."),
     ("Delivery at pace", "10–15 live searches at once, 90–95% of offers accepted, and around 170 people mobilised onto international projects in one campaign."),
+    ("Volume hiring", "Around 170 people hired onto international projects in one campaign, on top of 25–30 hires a year, plus SDR, BDR and graduate hiring."),
+    ("Third-party agencies", "15 years agency-side and years working alongside other agencies on major projects, so I brief, manage and measure partners properly."),
+    ("Scale-ups", "Helped scale two fast-growing businesses, one backed by Hamilton Bradshaw, James Caan's private equity firm."),
     ("Process builder", "Grew two recruitment teams from 1 to 11 and 3 to about 23, hiring and training every consultant."),
-    ("Tech and SaaS hiring", "Recruited AEs, SDRs, Solutions Engineers, Customer Success and sales leaders for technology and software companies, plus software, AI and cloud engineers."),
+    ("Tech and SaaS hiring", "Recruited AEs, SDRs, Solutions Engineers, Customer Success and sales leaders for technology companies, plus software, AI and cloud engineers."),
     ("AI-native", "My own AI sourcing assistant, Google AI and Cloud certificates and 16 hands-on labs."),
     ("Ready now", "Based in London, on European time with daily overlap with the US, and available immediately."),
  ], "two")))
+
+S.append(("Volume hiring engine: 50–60 GTM hires a year", p("Fifty to sixty hires a year cannot be run as fifty separate searches. Repeat roles such as SDRs, BDRs and Account Executives are hired in planned groups against one scorecard, while senior and niche roles run as individual searches. This is how I would build the engine so volume never costs quality.")
+ + table(["Role group", "Hires a year (illustrative)", "How I would hire them"], [
+    ["BDRs and SDRs", "14–18", "Quarterly groups by region, assessment days, shared start dates and onboarding"],
+    ["Account Executives (ERP, Redzone, Champion AI)", "14–18", "Rolling direct search plus a mid-year group for new territories"],
+    ["Solutions consultants and sales engineers", "6–8", "Individual searches with a demo stage; talent pool kept warm all year"],
+    ["Customer Success and account management", "6–8", "Small groups aligned to customer growth and renewals"],
+    ["Sales managers and regional leaders", "5–6", "Individual searches; retained partner for VP-level and confidential roles"],
+    ["Total", "50–60", "Around 13–15 hires a quarter, planned with each GM"],
+ ])
+ + table(["Funnel for one quarter (about 14 hires)", "Conversion", "Number needed"], [
+    ["Approaches, referrals and applicants", "-", "900–1,000"],
+    ["Engaged and interested", "About 30%", "280"],
+    ["Recruiter screens", "About 50%", "140"],
+    ["Hiring manager interviews", "About 50%", "70"],
+    ["Final stage", "About 60%", "42–45"],
+    ["Offers", "About 35%", "15–16"],
+    ["Hires (offers accepted)", "90%", "14"],
+ ])
+ + flow(["Group intake", "2-week sourcing sprint", "Batch screens", "Assessment day", "Panel day", "Offers same week", "One start date", "Shared onboarding"])
+ + table(["Assessment day session", "What it tests", "Who scores"], [
+    ["Outreach and cold call role-play (BDR / SDR)", "Resilience, curiosity, message quality", "Sales manager and a top BDR"],
+    ["Discovery call role-play (AE)", "Questioning, qualification (MEDDPICC), control of the call", "Sales manager and TA"],
+    ["Account plan exercise (AE)", "Commercial thinking for a mid-market manufacturer", "Regional leader"],
+    ["Values and team interview", "Coachability, ownership, collaboration", "Hiring manager and a peer"],
+ ])
+ + table(["Weekly rhythm at volume", "What happens"], [
+    ["Monday", "Priorities agreed with each GM; sourcing targets set for the week"],
+    ["Tuesday to Wednesday", "Batch recruiter screens; shortlists sent the same day"],
+    ["Thursday", "Panel or assessment days; scores in before the debrief"],
+    ["Friday", "Offers, references and the one-page update to every leader"],
+ ])
+ + cards([
+    ("Quality at volume", "Same scorecard for every candidate, calibration before each group, and scores submitted before anyone discusses a candidate."),
+    ("Speed at volume", "Interview days booked in leaders' diaries in advance, so a strong candidate never waits for a slot."),
+    ("Learning at volume", "90-day ramp and 12-month retention tracked by group, so each intake improves the next one."),
+ ])
+ + note("Illustrative hire mix and conversion rates for discussion; I would set them from QAD | Redzone's own data in the first 30 days.")))
+
+S.append(("Stakeholder management in practice: the day-to-day", p("The meeting rhythm sets the frame; the real work is the day-to-day. These are the situations every TA partner meets with busy senior leaders, and how I would handle each one, the same day and if it continues.")
+ + table(["Situation", "What I do the same day", "If it continues"], [
+    ["Hiring manager goes quiet on feedback", "Message with the candidate at risk and a 10-minute slot to decide", "Raise in the weekly 1:1 with their GM, with candidates lost to delay"],
+    ["The brief keeps changing", "Pause sourcing, run a 20-minute re-intake and write the new brief down for sign-off", "Show the GM what each change costs in time and pay"],
+    ["Every shortlist is rejected", "Ask for the top two reasons per candidate and re-calibrate with a sample profile", "Run a calibration session with three real profiles and the GM"],
+    ["Two leaders want different profiles", "Bring both into one call with the scorecard on screen and agree the must-haves", "The budget owner decides; I record it in the brief"],
+    ["A leader wants to go straight to an agency", "Share the market map and a direct shortlist date; agree the release rule", "Release under the agency model, with terms and a duplicate check"],
+    ["Offer is out of range and approval stalls", "Send the business case: market pay, candidate's alternatives, cost of waiting", "Escalate to Finance and the Chief People Officer within 24 hours"],
+    ["A candidate complains about the process", "Call them, fix the issue and thank them", "Review the stage with the hiring manager; update the standard"],
+ ])
+ + flow(["Hiring manager", "GM / regional leader", "Chief People Officer", "Leadership hiring review"])
+ + table(["I commit to (TA)", "I ask hiring managers to commit to"], [
+    ["Intake within 2 working days of approval", "30–45 minutes for the intake, with the scorecard agreed"],
+    ["First shortlist within 10 working days", "Feedback on every CV within 48 hours"],
+    ["Prepared candidates and interview kits", "Interview slots held each week while a role is open"],
+    ["A one-page update every Friday", "Scores submitted within 24 hours of each interview"],
+    ["Honest market advice, even when it is unwelcome", "A clear yes or no at the debrief"],
+ ])
+ + table(["Time zone", "Overlap with London", "How I would use it"], [
+    ["US East (New York, Miami)", "1pm–6pm UK", "1:1s, intakes and debriefs"],
+    ["US Central (Chicago)", "2pm–6pm UK", "Debriefs and offer calls"],
+    ["US West", "4pm–7pm UK", "Senior stakeholder calls, booked ahead"],
+    ["EMEA", "Full working day", "Screens, sourcing and EMEA leaders"],
+ ])
+ + cards([
+    ("New hiring managers", "A 30-minute 'how we hire' session and interview training before they run their first panel."),
+    ("No surprises", "Risks are raised early in writing, with options, never at the debrief."),
+    ("Trust through data", "Every push-back comes with numbers: how many people fit, what they cost and who else wants them."),
+ ])))
+
+PB = ("background:#0b0b0e;border-radius:12px;padding:16px 18px;color:#E8E8EE;font-family:'Helvetica Neue',Arial,sans-serif;margin:0.6rem 0 1rem;border:1px solid #2a2a33;")
+def pb_panel():
+    rows = [("A", "Account Executive · Mid-market ERP vendor · Chicago", "Hunter", 94),
+            ("B", "Senior AE · Manufacturing SaaS · Milwaukee", "Hunter", 91),
+            ("C", "AE · Supply chain software · Detroit", "Hunter", 88),
+            ("D", "Regional AE · Business software · Minneapolis", "Farmer", 79)]
+    r = "".join(f'<div style="display:flex;justify-content:space-between;align-items:center;background:#15151b;border:1px solid #26262f;border-radius:8px;padding:7px 10px;margin:5px 0;"><span><b style="color:#fff;">Candidate {a}</b> <span style="color:#a9a9b6;font-size:0.85rem;">{d}</span></span><span style="font-size:0.8rem;color:#7ee0a1;margin-left:8px;">{h}</span><b style="color:#FF9A84;font-size:1.1rem;margin-left:10px;">{s}</b></div>' for a, d, h, s in rows)
+    return (f'<div style="{PB}">'
+            '<div style="font-weight:800;font-size:1.3rem;color:#fff;">Peach<span style="background:linear-gradient(90deg,#FFB38A,#FF7A7A 45%,#E0479E);-webkit-background-clip:text;background-clip:text;color:transparent;">Box.</span> <span style="font-size:0.85rem;color:#a9a9b6;font-weight:600;">· Illustrative QAD | Redzone search · demo data</span></div>'
+            '<div style="margin-top:10px;font-size:0.8rem;color:#a9a9b6;text-transform:uppercase;letter-spacing:0.05em;">Hiring manager brief</div>'
+            '<div style="background:#15151b;border:1px solid #26262f;border-radius:8px;padding:9px 11px;margin:4px 0 10px;color:#E8E8EE;">Account Executive, ERP. Chicago or remote US Central. New-logo, mid-market manufacturers, 4+ years of quota attainment, long consultative deals.</div>'
+            '<div style="font-size:0.85rem;color:#E8E8EE;margin-bottom:8px;"><b style="color:#FFB38A;">Criteria:</b> ERP or manufacturing SaaS · new business · quota evidence · structured discovery · US Central &nbsp; <b style="color:#FFB38A;">Weighting:</b> skills 40 · track record 30 · location 15 · availability 15</div>'
+            '<div style="font-size:0.8rem;color:#a9a9b6;text-transform:uppercase;letter-spacing:0.05em;">Ranked shortlist</div>' + r +
+            '<div style="font-size:0.8rem;color:#a9a9b6;text-transform:uppercase;letter-spacing:0.05em;margin-top:10px;">Outreach draft · needs my approval</div>'
+            '<div style="background:#15151b;border:1px solid #26262f;border-radius:8px;padding:9px 11px;margin-top:4px;color:#E8E8EE;">Hi Candidate A, I noticed your move into mid-market ERP and your focus on manufacturers in the Midwest. I am hiring for a confidential AE role in that space and would value 15 minutes this week. <span style="color:#7ee0a1;font-weight:700;">· Approve</span> <span style="color:#a9a9b6;">· Edit</span></div>'
+            '</div>')
+
+S.append(("PeachBox. in my sourcing workflow", p('I built PeachBox., my own AI sourcing assistant, to understand how AI sourcing works under the hood and to speed up my own recruiting. At QAD | Redzone it would sit inside the sourcing stage: a hiring manager’s brief becomes weighted criteria, a ranked shortlist with the evidence behind each match, and outreach drafts that I approve before anything is sent. <a href="https://peachbox-demo.streamlit.app" target="_blank"><b>Watch the PeachBox. demo</b></a>.')
+ + pb_panel()
+ + table(["Stage", "How PeachBox. helps", "Human control"], [
+    ["Intake", "Turns the brief into criteria and weightings to agree with the hiring manager", "Hiring manager signs off the criteria"],
+    ["Market map", "Maps competitor sales teams by region, tenure and likelihood to move", "I check every company and title"],
+    ["Shortlist", "Scores candidates on skills, track record, location and availability, with reasons", "I review every profile before it reaches a leader"],
+    ["Outreach", "Drafts personal messages from each candidate's public background", "Nothing is sent without my approval"],
+    ["Reporting", "Response and stage conversion by channel and market", "Used to adjust sourcing weekly"],
+ ])
+ + note("Illustrative screen with demo data; no real candidates shown. PeachBox. is my own tool, built for my recruiting, and used alongside the company's ATS and approved sourcing tools.")))
+
+ORDER = ["Executive summary", "The brief and how this plan responds", "What you'll bring: my evidence",
+ "My talent acquisition operating model", "Volume hiring engine: 50–60 GTM hires a year",
+ "Partnering with senior, US-based stakeholders", "Stakeholder management in practice: the day-to-day",
+ "Third-party agencies and specialist search partners",
+ "Who QAD | Redzone is", "The GTM organisation I would be hiring for", "The SaaS sales motion and what it means for hiring",
+ "Workforce planning with leaders and finance", "The intake meeting: setting up every search to succeed",
+ "What great looks like: role scorecards", "Where the talent is: competitor and target map", "Sourcing playbook: direct first",
+ "PeachBox. in my sourcing workflow", "Regional delivery plan", "Recruiter screen: 30 minutes that save hours",
+ "Interview design: consistent, fair and fast", "Debrief and decision", "References and checks", "Offer management and closing",
+ "Candidate experience standards", "Capacity plan: delivering 50–60 hires a year", "ATS, data and reporting",
+ "Onboarding hand-off and quality of hire", "First 90 days", "Building the internal recruitment engine",
+ "Worked example: hiring an ERP Account Executive in Chicago", "AI-native recruiting for an AI-first company",
+ "Candidate approach and sample outreach", "Risks and how I would manage them",
+ "Interview preparation: questions I expect and my answers", "Summary of fit"]
+_d = dict(S)
+assert len(_d) == len(S) == len(ORDER) and set(ORDER) == set(_d), (set(_d) ^ set(ORDER))
+S = [(k, _d[k]) for k in ORDER]
+_num = {k: i + 1 for i, k in enumerate(ORDER)}
+import re as _re
+def _refs(s):
+    s = _re.sub(r"§§\[([^\]]+)\]", lambda m: ", ".join(f"{n:02d}" for n in sorted(_num[x] for x in m.group(1).split("|"))), s)
+    return _re.sub(r"§\[([^\]]+)\]", lambda m: f"{_num[m.group(1)]:02d}", s)
+S = [(k, _refs(v)) for k, v in S]
 
 def nav():
     return '<div class="nav">' + "".join(
