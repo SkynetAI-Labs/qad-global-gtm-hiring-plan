@@ -1,0 +1,2 @@
+from content import CSS, full_html
+open("preview.html","w").write(f'<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QAD | Redzone | Global GTM Hiring Engine | Adam Baig</title><style>body{{margin:0;padding:20px;background:#000;}} html{{scroll-behavior:smooth;}}{CSS}</style></head><body><div class="cs">{full_html()}</div></body></html>')
